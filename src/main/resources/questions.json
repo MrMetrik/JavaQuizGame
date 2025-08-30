@@ -1,0 +1,419 @@
+{
+  "QuestionList" : [
+    {
+      "id": 1,
+      "category": "Algorithms",
+      "difficulty": "easy",
+      "question": "What is the time complexity of binary search on a sorted array?",
+      "choices": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+      "answerIndex": 1
+    },
+    {
+      "id": 2,
+      "category": "Data Structures",
+      "difficulty": "easy",
+      "question": "Which data structure is used to implement Breadth-First Search (BFS)?",
+      "choices": ["Stack", "Queue", "Priority queue", "Set"],
+      "answerIndex": 1
+    },
+    {
+      "id": 3,
+      "category": "Databases",
+      "difficulty": "medium",
+      "question": "Which normal form removes partial dependency on a candidate key?",
+      "choices": ["1NF", "2NF", "3NF", "BCNF"],
+      "answerIndex": 1
+    },
+    {
+      "id": 4,
+      "category": "Networking",
+      "difficulty": "easy",
+      "question": "What is the primary purpose of DNS?",
+      "choices": [
+        "Route packets between networks",
+        "Provide end-to-end encryption",
+        "Translate domain names to IP addresses",
+        "Assign IP addresses dynamically"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": 5,
+      "category": "Networking",
+      "difficulty": "easy",
+      "question": "At which OSI layer does TCP operate?",
+      "choices": ["Data Link layer", "Network layer", "Transport layer", "Application layer"],
+      "answerIndex": 2
+    },
+    {
+      "id": 6,
+      "category": "Databases",
+      "difficulty": "easy",
+      "question": "In ACID properties for transactions, what does 'I' stand for?",
+      "choices": ["Integrity", "Isolation", "Independence", "Idempotence"],
+      "answerIndex": 1
+    },
+    {
+      "id": 7,
+      "category": "Algorithms",
+      "difficulty": "medium",
+      "question": "What is the worst-case time complexity of Heap Sort?",
+      "choices": ["O(n^2)", "O(log n)", "O(n log n)", "O(n)"],
+      "answerIndex": 2
+    },
+    {
+      "id": 8,
+      "category": "Graphs",
+      "difficulty": "medium",
+      "question": "Which algorithm finds the shortest path in a graph with non-negative edge weights?",
+      "choices": ["Breadth-First Search", "Depth-First Search", "Dijkstra's algorithm", "Prim's algorithm"],
+      "answerIndex": 2
+    },
+    {
+      "id": 9,
+      "category": "Operating Systems",
+      "difficulty": "medium",
+      "question": "Which CPU scheduling policy is prone to starvation if implemented without aging?",
+      "choices": ["First-Come, First-Served (FCFS)", "Round Robin", "Priority (without aging)", "Lottery scheduling"],
+      "answerIndex": 2
+    },
+    {
+      "id": 10,
+      "category": "Algorithms",
+      "difficulty": "medium",
+      "question": "Which of the following sorting algorithms is stable by default?",
+      "choices": ["Merge sort", "Quick sort (Lomuto)", "Heap sort", "Selection sort"],
+      "answerIndex": 0
+    },
+    {
+      "id": 11,
+      "category": "Data Structures",
+      "difficulty": "easy",
+      "question": "What is the average-case time complexity for lookup in a hash table (with a good hash function)?",
+      "choices": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+      "answerIndex": 0
+    },
+    {
+      "id": 12,
+      "category": "Algorithms",
+      "difficulty": "easy",
+      "question": "What is the average-case time complexity of Quick Sort?",
+      "choices": ["O(n^2)", "O(n log n)", "O(log n)", "O(n)"],
+      "answerIndex": 1
+    },
+    {
+      "id": 13,
+      "category": "Theory",
+      "difficulty": "medium",
+      "question": "Which of the following is NP-complete?",
+      "choices": ["Subset Sum", "Sorting", "Primality Testing", "Shortest Path in DAG"],
+      "answerIndex": 0
+    },
+    {
+      "id": 14,
+      "category": "Graphs",
+      "difficulty": "medium",
+      "question": "Which algorithm can find shortest paths in graphs with negative edge weights (no negative cycles)?",
+      "choices": ["Dijkstra's algorithm", "Bellman-Ford", "Kruskal's algorithm", "Floyd-Warshall only for trees"],
+      "answerIndex": 1
+    },
+    {
+      "id": 15,
+      "category": "Algorithms",
+      "difficulty": "medium",
+      "question": "Which Minimum Spanning Tree algorithm typically uses a union-find (disjoint set) data structure?",
+      "choices": ["Prim's algorithm", "Kruskal's algorithm", "Dijkstra's algorithm", "Bellman-Ford"],
+      "answerIndex": 1
+    },
+    {
+      "id": 16,
+      "category": "Data Structures",
+      "difficulty": "easy",
+      "question": "Which tree traversal yields nodes in sorted order for a Binary Search Tree (BST)?",
+      "choices": ["Preorder", "Postorder", "Inorder", "Level order"],
+      "answerIndex": 2
+    },
+    {
+      "id": 17,
+      "category": "Databases",
+      "difficulty": "easy",
+      "question": "Which index type is generally best for range queries?",
+      "choices": ["Hash index", "B-tree index", "Bitmap index", "GiST index for text"],
+      "answerIndex": 1
+    },
+    {
+      "id": 18,
+      "category": "Databases",
+      "difficulty": "easy",
+      "question": "Which JOIN returns rows when there is at least one match in both tables?",
+      "choices": ["LEFT JOIN", "RIGHT JOIN", "INNER JOIN", "FULL OUTER JOIN"],
+      "answerIndex": 2
+    },
+    {
+      "id": 19,
+      "category": "Databases",
+      "difficulty": "medium",
+      "question": "Which isolation level prevents dirty reads but allows non-repeatable reads?",
+      "choices": ["Read Uncommitted", "Read Committed", "Repeatable Read", "Serializable"],
+      "answerIndex": 1
+    },
+    {
+      "id": 20,
+      "category": "Web",
+      "difficulty": "easy",
+      "question": "Which HTTP method is NOT idempotent?",
+      "choices": ["PUT", "DELETE", "POST", "GET"],
+      "answerIndex": 2
+    },
+    {
+      "id": 21,
+      "category": "Networking",
+      "difficulty": "easy",
+      "question": "What is the default TCP port for HTTPS?",
+      "choices": ["80", "21", "25", "443"],
+      "answerIndex": 3
+    },
+    {
+      "id": 22,
+      "category": "Networking",
+      "difficulty": "easy",
+      "question": "How many bits are in an IPv6 address?",
+      "choices": ["32", "64", "128", "256"],
+      "answerIndex": 2
+    },
+    {
+      "id": 23,
+      "category": "Networking",
+      "difficulty": "easy",
+      "question": "What is the subnet mask for a /24 network?",
+      "choices": ["255.255.0.0", "255.255.255.0", "255.255.255.128", "255.0.0.0"],
+      "answerIndex": 1
+    },
+    {
+      "id": 24,
+      "category": "Security",
+      "difficulty": "easy",
+      "question": "In a digital signature scheme, which key is used to create the signature?",
+      "choices": ["Public key", "Private key", "Session key", "Shared secret"],
+      "answerIndex": 1
+    },
+    {
+      "id": 25,
+      "category": "Security",
+      "difficulty": "easy",
+      "question": "Salting passwords primarily protects against which attack?",
+      "choices": ["Man-in-the-middle", "Rainbow table", "SQL injection", "Cross-site scripting"],
+      "answerIndex": 1
+    },
+    {
+      "id": 26,
+      "category": "Security",
+      "difficulty": "easy",
+      "question": "Which practice best mitigates SQL injection?",
+      "choices": ["Prepared statements (parameterized queries)", "Input length checks only", "Disabling cookies", "Using GET requests instead of POST"],
+      "answerIndex": 0
+    },
+    {
+      "id": 27,
+      "category": "Security",
+      "difficulty": "medium",
+      "question": "SameSite cookies primarily help mitigate which vulnerability?",
+      "choices": ["XSS", "CSRF", "SQL injection", "Open redirect"],
+      "answerIndex": 1
+    },
+    {
+      "id": 28,
+      "category": "Security",
+      "difficulty": "medium",
+      "question": "Which property is essential for a cryptographic hash function?",
+      "choices": ["Preimage resistance", "Perfect secrecy", "Non-repudiation", "Forward secrecy"],
+      "answerIndex": 0
+    },
+    {
+      "id": 29,
+      "category": "Operating Systems",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT one of Coffman's conditions for deadlock?",
+      "choices": ["Mutual exclusion", "Hold and wait", "Preemption is allowed", "Circular wait"],
+      "answerIndex": 2
+    },
+    {
+      "id": 30,
+      "category": "Operating Systems",
+      "difficulty": "medium",
+      "question": "Which page replacement algorithm can suffer from Belady's anomaly?",
+      "choices": ["LRU", "FIFO", "Optimal", "Clock (Second chance)"],
+      "answerIndex": 1
+    },
+    {
+      "id": 31,
+      "category": "Operating Systems",
+      "difficulty": "easy",
+      "question": "Which CPU scheduling algorithm uses a time quantum?",
+      "choices": ["SJF", "FCFS", "Round Robin", "Priority"],
+      "answerIndex": 2
+    },
+    {
+      "id": 32,
+      "category": "Operating Systems",
+      "difficulty": "easy",
+      "question": "What does a mutex primarily protect?",
+      "choices": ["Critical section", "CPU frequency", "Virtual address space", "I/O throughput"],
+      "answerIndex": 0
+    },
+    {
+      "id": 33,
+      "category": "Operating Systems",
+      "difficulty": "medium",
+      "question": "Which hardware component speeds up virtual address translation?",
+      "choices": ["MMU", "TLB", "DMA controller", "NIC"],
+      "answerIndex": 1
+    },
+    {
+      "id": 34,
+      "category": "Computer Architecture",
+      "difficulty": "easy",
+      "question": "Which cache write policy writes to both cache and main memory simultaneously?",
+      "choices": ["Write-back", "Write-through", "Write-around", "Copy-back"],
+      "answerIndex": 1
+    },
+    {
+      "id": 35,
+      "category": "Computer Architecture",
+      "difficulty": "medium",
+      "question": "A direct-mapped cache has what associativity?",
+      "choices": ["1-way", "2-way", "4-way", "Fully associative"],
+      "answerIndex": 0
+    },
+    {
+      "id": 36,
+      "category": "Computer Architecture",
+      "difficulty": "easy",
+      "question": "What is the range of an 8-bit two's complement signed integer?",
+      "choices": ["-255 to 255", "-128 to 127", "0 to 255", "-127 to 128"],
+      "answerIndex": 1
+    },
+    {
+      "id": 37,
+      "category": "Programming Languages",
+      "difficulty": "medium",
+      "question": "Which memory management strategy cannot reclaim cyclic references if used alone?",
+      "choices": ["Mark-and-sweep GC", "Reference counting", "Copying GC", "Tracing GC"],
+      "answerIndex": 1
+    },
+    {
+      "id": 38,
+      "category": "Programming",
+      "difficulty": "medium",
+      "question": "What makes a function tail-recursive?",
+      "choices": [
+        "It has multiple recursive calls",
+        "The recursive call is the last operation (no work after it)",
+        "It uses memoization",
+        "It has no base case"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 39,
+      "category": "Software Engineering",
+      "difficulty": "easy",
+      "question": "Which testing technique is based on the internal structure of the code?",
+      "choices": ["Black-box testing", "White-box testing", "Acceptance testing", "Exploratory testing"],
+      "answerIndex": 1
+    },
+    {
+      "id": 40,
+      "category": "Tools",
+      "difficulty": "easy",
+      "question": "Which Git command creates a new branch and switches to it?",
+      "choices": ["git branch feature", "git checkout -b feature", "git merge feature", "git clone feature"],
+      "answerIndex": 1
+    },
+    {
+      "id": 41,
+      "category": "Compilers",
+      "difficulty": "easy",
+      "question": "Which compiler phase converts source code into a stream of tokens?",
+      "choices": ["Lexical analysis", "Parsing", "Semantic analysis", "Code generation"],
+      "answerIndex": 0
+    },
+    {
+      "id": 42,
+      "category": "Compilers",
+      "difficulty": "easy",
+      "question": "Which compiler phase typically builds the Abstract Syntax Tree (AST)?",
+      "choices": ["Lexical analysis", "Parsing (syntax analysis)", "Optimization", "Code emission"],
+      "answerIndex": 1
+    },
+    {
+      "id": 43,
+      "category": "Algorithms",
+      "difficulty": "easy",
+      "question": "Which asymptotic notation gives a tight bound?",
+      "choices": ["Big-O", "Big-Theta", "Little-o", "Big-Omega (lower bound only)"],
+      "answerIndex": 1
+    },
+    {
+      "id": 44,
+      "category": "Theory",
+      "difficulty": "medium",
+      "question": "DFAs and NFAs have what relationship in terms of languages recognized?",
+      "choices": ["DFAs are more powerful", "NFAs are more powerful", "They are equivalent", "Only for finite languages"],
+      "answerIndex": 2
+    },
+    {
+      "id": 45,
+      "category": "Data Structures",
+      "difficulty": "easy",
+      "question": "Which data structure is commonly used to implement a priority queue?",
+      "choices": ["Stack", "Queue", "Binary heap", "Deque"],
+      "answerIndex": 2
+    },
+    {
+      "id": 46,
+      "category": "Data Structures",
+      "difficulty": "easy",
+      "question": "Which collision resolution technique stores colliding keys in linked lists at the same index?",
+      "choices": ["Open addressing", "Quadratic probing", "Separate chaining", "Double hashing"],
+      "answerIndex": 2
+    },
+    {
+      "id": 47,
+      "category": "Distributed Systems",
+      "difficulty": "medium",
+      "question": "Which theorem states that under a network partition, a distributed system must choose between consistency and availability?",
+      "choices": ["FLP impossibility", "CAP theorem", "Paxos theorem", "Amdahl's law"],
+      "answerIndex": 1
+    },
+    {
+      "id": 48,
+      "category": "Distributed Systems",
+      "difficulty": "medium",
+      "question": "Which protocol ensures atomic commit across distributed systems but can block participants?",
+      "choices": ["Two-phase commit (2PC)", "Three-way handshake", "Raft", "Gossip protocol"],
+      "answerIndex": 0
+    },
+    {
+      "id": 49,
+      "category": "Data Structures",
+      "difficulty": "medium",
+      "question": "What is a key property of a Bloom filter?",
+      "choices": [
+        "No false positives, possible false negatives",
+        "Possible false positives, no false negatives",
+        "Supports deletions natively without extra data",
+        "Provides exact membership"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 50,
+      "category": "Data Structures",
+      "difficulty": "medium",
+      "question": "Which data structure offers amortized O(1) append while maintaining O(1) random access?",
+      "choices": ["Singly linked list", "Dynamic array (e.g., ArrayList)", "Stack (linked list)", "Balanced BST"],
+      "answerIndex": 1
+    }
+  ]
+}
